@@ -5,10 +5,10 @@ After it wiki will remember all users which created, edited or removed pages.
 You may want to redefine helper method @wiki_user@ (to render link to user profile). For example:
 
 module WikiPagesHelper
-  include Irwi::Helpers::WikiPagesHelper
+include Irwi::Helpers::WikiPagesHelper
 
-  def wiki_user( user )
-    user ? link_to( user.login, user_path( user ) ) : "Guest"
-  end
+def wiki_user( user )
+  user ? link_to( user.login, user_path( user ) ) : "Guest"
+end
 
 end
