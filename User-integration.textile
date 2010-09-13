@@ -1,0 +1,14 @@
+In order to integrate wiki into your user system you should provide method @current_user@, accessible from controller and helpers.
+
+After it wiki will remember all users which created, edited or removed pages.
+
+You may want to redefine helper method @wiki_user@ (to render link to user profile). For example:
+
+module WikiPagesHelper
+  include Irwi::Helpers::WikiPagesHelper
+
+  def wiki_user( user )
+    user ? link_to( user.login, user_path( user ) ) : "Guest"
+  end
+
+end
