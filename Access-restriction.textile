@@ -6,12 +6,12 @@ You may restrict access for users to certain actions in wiki:
 
 In order to do it you should define corresponding methods in your controller:
 
-class WikiPagesController < ApplicationController
+bc.. class WikiPagesController < ApplicationController
 
 acts_as_wiki_pages_controller
 
 def show_allowed?
-  true # Show history to all
+  true # Show page to all users
 end
 
 def history_allowed?
@@ -19,11 +19,12 @@ def history_allowed?
 end
 
 def edit_allowed?
-  current_user # Allow editing only to logged users
+  current_user ? true : false # Allow editing only to logged users
 end
 
 def destroy_allowed?
-    @page.path != '' && current_user && current_user.admin? # Allow editing only to admins, and not to root page
+    @page.path != '' && current_user && current_user.admin? 
+    # Allow editing only to admins, and not to root page
 end
 
 def not_allowed
