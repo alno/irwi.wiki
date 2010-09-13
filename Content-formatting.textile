@@ -7,3 +7,5 @@ h2. Links between pages
 When you type in content something like
 
 &#91;&#91;Some other page]]
+
+It will create link to page with such title if it exists or like "/wiki/Some+other+page" if not exists
