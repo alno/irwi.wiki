@@ -1,0 +1,9 @@
+In Irwi wiki your content may be formatted using one of "formatter" objects. Now there are following available:
+* RedCloth - default
+* BlueCloth
+
+h2. Links between pages
+
+When you type in content something like
+
+&#91;&#91;Some other page]]
