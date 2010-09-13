@@ -1,1 +1,24 @@
-Welcome to the riwiki wiki!
+Welcome to the Irwi wiki!
+
+h2. Installation
+
+Setup gemcutter as gem source:
+
+@sudo gem install gemcutter@
+@gem tumble@
+
+And install irwi gem (recommended):
+
+<code>sudo gem install irwi</code>
+
+And add to your environment.rb:
+
+@config.gem "irwi", :source => "http://gemcutter.org"@
+
+Or in your application directory call:
+
+@script/plugin install git://github.com/alno/irwi@
+
+In order to generate wiki in application directory call:
+
+@script/generate irwi_wiki@
