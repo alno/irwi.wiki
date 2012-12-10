@@ -24,7 +24,7 @@ end
 
 def destroy_allowed?
     @page.path != '' && current_user && current_user.admin? 
-    # Allow deleting only to admins, and not to root page
+    # Allow editing only to admins, and not to root page
 end
 
 def not_allowed
