@@ -2,7 +2,7 @@ Welcome to the Irwi wiki!
 
 h2. Installation
 
-Setup gemcutter as gem source:
+Setup [gemcutter] as gem source:
 
 @sudo gem install gemcutter@
 @gem tumble@
