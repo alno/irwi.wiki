@@ -5,7 +5,7 @@ h2. Installation
 Setup gemcutter as gem source:
 
 @sudo gem install gemcutter@
-@gem tumble@
+@sudo gem install tumble@
 
 And install irwi gem (recommended):
 
